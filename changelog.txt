@@ -1,4 +1,13 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.0
+Date: 2026-07-01
+  Changes:
+    - Updated to 2.1
+    - Changed resource minable results and recipe results from 'probability' to 'independent_probability' (ProductPrototype rework)
+    - Changed 'scrap-recycling' recipe category (string) to categories (array) to match RecipePrototype::categories
+    - Changed Janky Quality compatibility to set categories (array) instead of category on 'scrap-recycling'
+    - Updated furnace output-slot upscaling check in data-final-fixes.lua to compare against the recipe's categories array instead of a single category
+---------------------------------------------------------------------------------------------------
 Version: 2.0.0
 Date: 2024-11-18
   Changes:

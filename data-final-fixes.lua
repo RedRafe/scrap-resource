@@ -17,13 +17,15 @@ end
 if settings.startup['sr_scrap_recycling'].value then
   local recipe = data.raw.recipe['scrap-recycling']
   if recipe then
-    local category = recipe and recipe.category
+    local categories = recipe.categories or {}
     local max_results = table_size((recipe or {}).results or {})
 
     for _, furnace in pairs(data.raw.furnace) do
       local upscale = false
       for _, cat in pairs(furnace.crafting_categories or {}) do
-        upscale = upscale or (cat == category)
+        for _, recipe_cat in pairs(categories) do
+          upscale = upscale or (cat == recipe_cat)
+        end
       end
 
       if upscale then

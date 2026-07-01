@@ -43,5 +43,5 @@ else
 end
 
 if mods['janky-quality'] and scrap_recipe() then
-  data.raw.recipe['scrap-recycling'].category = 'jq-recycling'
+  data.raw.recipe['scrap-recycling'].categories = {'jq-recycling'}
 end
