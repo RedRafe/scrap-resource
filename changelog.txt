@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.2.0
+Date: 2026-08-07
+  Changes:
+    - Added 'Use scrap as main resource' startup setting: when enabled, scrap autoplace uses the same settings as vanilla iron ore
+---------------------------------------------------------------------------------------------------
 Version: 2.1.0
 Date: 2026-07-01
   Changes:
