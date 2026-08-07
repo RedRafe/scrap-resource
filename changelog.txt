@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.2.1
+Date: 2026-08-07
+  Changes:
+    - Fixed 'scrap-recycling' recipe failing to load ("Value must be a dictionary in property tree ... ingredients[0]") by changing its ingredients from the removed shorthand array form to the required {type, name, amount} dictionary form
+---------------------------------------------------------------------------------------------------
 Version: 2.2.0
 Date: 2026-08-07
   Changes:
